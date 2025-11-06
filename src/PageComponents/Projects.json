@@ -62,7 +62,7 @@
     {
         "id":13,
         "name":"project",
-        "source":"s/Images/still.jpg"
+        "source":"/Images/still.jpg"
     },{
         "id":14,
         "name":"project",
