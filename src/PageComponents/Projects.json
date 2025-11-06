@@ -2,99 +2,99 @@
     {
         "id":1,
         "name":"project",
-        "source":"../src/assets/Images/car.jpg"
+        "source":"Images/car.jpg"
     },
     {
         "id":2,
         "name":"project",
-        "source":"../src/assets/Images/image2.jpg"
+        "source":"/Images/image2.jpg"
     },
     {
         "id":3,
         "name":"project",
-        "source":"../src/assets/Images/robots.webp"
+        "source":"/Images/robots.webp"
     },
     {
         "id":4,
         "name":"project",
-        "source":"../src/assets/Images/library.jpg"
+        "source":"/Images/library.jpg"
     },
     {
         "id":5,
         "name":"project",
-        "source":"../src/assets/Images/car.jpg"
+        "source":"/Images/car.jpg"
     },
     {
         "id":6,
         "name":"project",
-        "source":"../src/assets/Images/christmas.jpg"
+        "source":"/Images/christmas.jpg"
     },
     {
         "id":7,
         "name":"project",
-        "source":"../src/assets/Images/coding.jpg"
+        "source":"/Images/coding.jpg"
     },
     {
         "id":8,
         "name":"project",
-        "source":"../src/assets/Images/gamepad.jpg"
+        "source":"/Images/gamepad.jpg"
     },
     {
         "id":9,
         "name":"project",
-        "source":"../src/assets/Images/HC.webp"
+        "source":"/Images/HC.webp"
     },
     {
         "id":10,
         "name":"project",
-        "source":"../src/assets/Images/sealife.webp"
+        "source":"/Images/sealife.webp"
     },
     {
         "id":11,
         "name":"project",
-        "source":"../src/assets/Images/wildlife.png"
+        "source":"/Images/wildlife.png"
     },
     {
         "id":12,
         "name":"project",
-        "source":"../src/assets/Images/image2.webp"
+        "source":"/Images/image2.webp"
     },
     {
         "id":13,
         "name":"project",
-        "source":"../src/assets/Images/still.jpg"
+        "source":"s/Images/still.jpg"
     },{
         "id":14,
         "name":"project",
-        "source":"../src/assets/Images/image3.webp"
+        "source":"/Images/image3.webp"
     },
     {
         "id":15,
         "name":"project",
-        "source":"../src/assets/Images/tree.jpg"
+        "source":"/Images/tree.jpg"
     },
     {
         "id":16,
         "name":"project",
-        "source":"../src/assets/Images/santa.jpg"
+        "source":"/Images/santa.jpg"
     },
     {
         "id":17,
         "name":"project",
-        "source":"../src/assets/Images/image4.jpeg"
+        "source":"/Images/image4.jpeg"
     },
     {
         "id":18,
         "name":"project",
-        "source":"../src/assets/Images/cyberpunk.jpg"
+        "source":"/Images/cyberpunk.jpg"
     },{
         "id":19,
         "name":"project 2",
-        "source":"../src/assets/Images/robots.webp"
+        "source":"/Images/robots.webp"
     }
     ,{
         "id":20,
         "name":"project 3",
-        "source":"../src/assets/Images/space.webp"
+        "source":"Images/space.webp"
     }
 ]
