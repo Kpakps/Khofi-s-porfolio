@@ -1,0 +1,96 @@
+.about-container {
+  padding: 3rem 1rem;
+  background: #fafafa;
+  min-height: 100vh;
+  text-align: center;
+}
+
+.intro {
+  max-width: 700px;
+  margin: 0 auto 3rem;
+}
+
+.intro h2 {
+  font-size: 2rem;
+  color: #333;
+}
+
+.intro p {
+  color: #555;
+  font-size: 1.1rem;
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 5rem;
+  justify-items: center;
+}
+
+.skill-card {
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  width: 100%;
+  max-width: 320px;
+  padding: 1.5rem;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  text-align: center;
+}
+
+.skill-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+}
+
+.skill-img {
+  width: 100%;
+  height: 200px;
+  border-radius: 10px;
+  object-fit: cover;
+  margin-bottom: 1rem;
+}
+
+.skill-title {
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+  color: #222;
+}
+
+.toggle-btn {
+  background: #007bff;
+  border: none;
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: background 0.3s;
+}
+
+.toggle-btn:hover {
+  background: #0056b3;
+}
+
+.skill-description {
+  max-height: 0;
+  overflow: hidden;
+  opacity: 0;
+  transition: all 0.4s ease;
+  margin-top: 0.5rem;
+}
+
+.skill-description.open {
+  max-height: 150px;
+  opacity: 1;
+  margin-top: 1rem;
+}
+
+.skill-description p {
+  font-size: 0.95rem;
+  color: #555;
+  line-height: 1.5;
+  background: #f7f7f7;
+  padding: 0.75rem;
+  border-radius: 8px;
+}
