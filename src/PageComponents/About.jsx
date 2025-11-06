@@ -45,14 +45,14 @@ export default function About() {
       title: "Motion Graphics Designer pro",
       description:
         "Creates graphics that are in motion, such as animated logos, explainer videos, title sequences for film and TV, GIFs, and other dynamic content for various digital platforms.",
-      images: "../src/assets/Images/car.jpg",
+      images: "/Images/car.jpg",
     },
     {
       id: "environmental",
       title: "Environmental Graphic Designer",
       description:
         "Designs visual elements in physical spaces to enhance the user experience, including signage, wall murals, museum exhibitions, office branding, and public transportation navigation aids.",
-      images: "/../src/assets/Images/tree.jpg",
+      images: "/Images/tree.jpg",
     },
     {
       id: "art-illustration",
