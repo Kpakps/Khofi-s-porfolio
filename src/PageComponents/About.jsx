@@ -3,7 +3,7 @@ import "./About.css";
 
 export default function About() {
   const [openSkill, setOpenSkill] = useState(null);
-
+  ///////////////////////////////////////////////////////////////////
   const skills = [
     {
       id: "brand-identity",
@@ -75,8 +75,15 @@ export default function About() {
         "A designer who takes on a variety of projects across different disciplines, often working independently for multiple clients.",
       images: "/Profile-Images/Profile.jpeg",
     },
+    {
+      id: "generalist-freelancer-9",
+      title: "Movie Maker",
+      description:
+        "A designer who takes on a variety of projects across movie disciplines, often working independently for multiple clients ☺️☺️☺️.",
+      images: "/Profile-Images/Profile.jpeg",
+    },
   ];
-
+  //////////////////////////////////////////////////////////////////////////////////
   const handleToggle = (id) => {
     setOpenSkill(openSkill === id ? null : id);
   };
