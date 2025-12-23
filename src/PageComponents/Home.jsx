@@ -18,7 +18,10 @@ export default function Home() {
           </p>
           <div className={`info-box ${open ? "open" : ""}`}>
             <p>
-              <b>Welcome to my Porfolio</b>
+              <b>Hello Mate, I'm Khofi</b>
+            </p>
+            <p>
+              <i>A Graphic designer</i>
             </p>
           </div>
         </div>

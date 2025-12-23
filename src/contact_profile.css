@@ -1,0 +1,92 @@
+/* Main container */
+.contact-container-cprofile {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4rem;
+  min-height: 60vh;
+  padding: 2rem;
+  background: #f7f9fc;
+  position: relative;
+  flex-wrap: wrap;
+}
+
+/* Profile image section */
+.profile-cprofile img {
+  width: 320px;
+  height: 320px;
+  object-fit: cover;
+  border-radius: 20%;
+  border: 5px solid #ddd;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Right section */
+.contact-box-cprofile {
+  display: flex;
+  gap: 2rem;
+  margin-top: 1.5rem;
+}
+
+/* Title */
+.contact-container-cprofile h1 {
+  position: absolute;
+  top: 2rem;
+  font-size: 2rem;
+  color: #333;
+}
+
+/* Social icons */
+.social-media {
+  font-size: 3rem;
+  cursor: pointer;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+/* Individual platform colors */
+#fb {
+  color: #1877f2;
+}
+
+#wa {
+  color: #25d366;
+}
+
+#ig {
+  color: #e1306c;
+}
+
+/* Hover effect */
+.social-media:hover {
+  transform: translateY(-6px) scale(1.1);
+}
+
+/* Responsive layout */
+@media (max-width: 768px) {
+  .contact-container-cprofile {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .contact-container-cprofile h1 {
+    position: static;
+    margin-bottom: 1rem;
+  }
+}
+.text-note {
+  width: 100%;
+  max-width: 900px;
+  margin: 3rem auto 2rem;
+  padding: 1.5rem 2rem;
+  line-height: 1.5;
+  font-size: 1rem;
+  color: #333;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+.text-note::first-line {
+  font-weight: 700;
+  font-size: 1.1rem;
+}

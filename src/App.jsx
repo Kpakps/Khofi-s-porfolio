@@ -5,21 +5,24 @@ import Project from "./PageComponents/Project.jsx";
 import "./App.css";
 import Navbar from "./PageComponents/Navbar.jsx";
 import Contact from "./PageComponents/Contact.jsx";
+import Cprofle from "./contact_profile.jsx";
 
 function App() {
   return (
     <>
       <Navbar />
-      <Home />
+
+      {/*<Home />
       <About />
       <Project />
-      <Contact />
+      <Contact />*/}
 
-      {/*<Routes>
+      <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/about" element={<About />} />
         <Route path="/project" element={<Project />} />
-      </Routes>*/}
+        <Route path="/contact" element={<Cprofle />} />
+      </Routes>
     </>
   );
 }
